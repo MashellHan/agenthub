@@ -1,5 +1,7 @@
 # AgentHub
 
+English | [简体中文](./README.zh-CN.md)
+
 > See running Claude Code agents on your Mac, in real time. Replay finished sessions. Understand what your agents actually did.
 
 AgentHub is a small, local-first desktop app. No telemetry, no network — it just watches `~/.claude/` and shows you what's happening.
